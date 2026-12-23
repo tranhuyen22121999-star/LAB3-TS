@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.pytest_cache/
+.DS_Store
+# dữ liệu gốc lớn, không đẩy lên Git
+data/raw/*
+!data/raw/.gitkeep
+results/models/*
+!results/models/.gitkeep
