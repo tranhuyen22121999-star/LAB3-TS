@@ -10,7 +10,3 @@ các notebook chỉ có tiêu đề và câu hỏi cần trả lời. Các thàn
 - `tests/`: kiểm tra phần `src/`; `main.py`: điều phối pipeline
 - `results/`: hình, bảng và mô hình xuất ra; `docs/bao_cao.md`: báo cáo
 
-## Dữ liệu
-Hourly Energy Consumption (PJM, đơn vị MW), file `AEP_hourly.csv`:
-https://www.kaggle.com/datasets/robikscube/hourly-energy-consumption?select=AEP_hourly.csv
-Kaggle yêu cầu đăng nhập nên tải thủ công và đặt vào `data/raw/AEP_hourly.csv`.
